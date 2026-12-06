@@ -1,0 +1,9 @@
+name: on-tag
+on:
+  push:
+    tags: ['v*']
+jobs:
+  hit:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "TAG_WORKFLOW_RAN ref=$GITHUB_REF"
